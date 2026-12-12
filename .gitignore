@@ -1,0 +1,24 @@
+node_modules/
+.wxt/
+.output/
+dist/
+
+# Secrets and local credentials (never commit)
+.env
+.env.*
+!.env.example
+!.env.template
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+.npmrc
+.pypirc
+credentials.json
+credentials-*.json
+secrets.json
+secrets/
+*.log
+.DS_Store
