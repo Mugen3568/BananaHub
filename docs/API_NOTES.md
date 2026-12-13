@@ -1,4 +1,5 @@
 # Browser API notes
+
 - Chrome Tabs API: https://developer.chrome.com/docs/extensions/reference/api/tabs — active is per-window; focus requires windows.update in addition to tabs.update. Audible may be absent; treat unknown as protected. Discarded tabs remain visible and reload on activation.
 - MDN tabs.discard: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/tabs/discard — Firefox resolves without returning a Tab. Adapter queries the tab again to verify discard.
 - MDN storage.session: https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/API/storage/session — data clears on browser shutdown; no persistent tab IDs.

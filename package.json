@@ -1,1 +1,15 @@
-{"name":"bananahub","private":true,"packageManager":"pnpm@11.25.0","scripts":{"typecheck":"pnpm -r typecheck","test":"pnpm -r test","build":"pnpm -r build"}}
+{
+  "name": "bananahub",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test",
+    "build": "pnpm format:check && pnpm -r build",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}

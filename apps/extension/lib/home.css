@@ -1,0 +1,134 @@
+.home-now {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.home-now h2 {
+  margin: 0 0 10px;
+}
+.home-now p {
+  margin: 0;
+}
+.soon-row,
+.soon-tab,
+.soon-actions,
+.soon-actions button,
+.unread-strip,
+.unread-strip button,
+.home-event {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.soon-row,
+.home-event {
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+.soon-row:first-of-type {
+  border-top: 1px solid var(--line);
+}
+.soon-tab {
+  min-width: 0;
+  text-align: left;
+  background: transparent;
+  padding: 3px;
+  border: 0;
+}
+.soon-tab > span:last-child {
+  display: grid;
+  min-width: 0;
+  gap: 3px;
+}
+.soon-tab strong,
+.launch-strip button > span:last-child,
+.unread-strip strong {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 100%;
+}
+.soon-tab small,
+.home-event time,
+.unread-strip button > span:last-child {
+  font:
+    12px GeistMono,
+    monospace;
+  color: var(--muted);
+}
+.soon-actions {
+  flex: none;
+  gap: 6px;
+}
+.soon-actions button {
+  padding: 8px 11px;
+  gap: 6px;
+  font-size: 13px;
+  background: transparent;
+  border-color: transparent;
+}
+.soon-actions button:last-child {
+  padding: 8px;
+  color: var(--muted);
+}
+.soon-actions button:hover,
+.home-now .soon-tab:hover,
+.home-now .launch-strip button:hover {
+  background: var(--hover);
+}
+.unread-strip {
+  flex-wrap: wrap;
+}
+.unread-strip button {
+  padding: 6px 12px 6px 6px;
+  max-width: 100%;
+}
+.unread-strip button > span:last-child {
+  color: var(--surface);
+  background: var(--text);
+  border-radius: 20px;
+  padding: 3px 7px;
+  white-space: nowrap;
+}
+.launch-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(82px, 1fr));
+  gap: 6px;
+}
+.launch-strip button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 8px 2px;
+  font-size: 13px;
+  border: none;
+  background: transparent;
+}
+.launch-strip .appicon {
+  background: var(--surface);
+}
+.home-event span {
+  overflow-wrap: anywhere;
+}
+.home-event time {
+  flex: none;
+}
+@media (max-width: 640px) {
+  .soon-row {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+  .soon-actions {
+    flex-wrap: wrap;
+  }
+  .soon-actions button {
+    padding: 7px;
+  }
+  .home-now {
+    gap: 20px;
+  }
+}
